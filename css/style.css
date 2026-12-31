@@ -1,0 +1,52 @@
+:root {
+  --blue: #1d3fbb;
+  --ink: #171c2e;
+  --line: #dfe3ec;
+  --sale: #c22a1f;
+  --bs-font-sans-serif: "Lexend", system-ui, sans-serif;
+  --bs-body-color: var(--ink);
+  --bs-body-bg: #f4f6fa;
+}
+
+h1 { font-size: clamp(1.6rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: -.02em; }
+
+.toolbar { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; }
+.sort { display: flex; align-items: center; gap: .75rem; white-space: nowrap; }
+
+@media (max-width: 575.98px) {
+  .sort { width: 100%; }
+}
+
+/* Thẻ sản phẩm */
+.product {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+.photo { position: relative; width: 100%; aspect-ratio: 1; }
+.photo img { width: 100%; height: 100%; padding: 8%; object-fit: contain; }
+.discount {
+  position: absolute;
+  top: .75rem;
+  left: .75rem;
+  padding: .15rem .5rem;
+  border-radius: 6px;
+  background: var(--sale);
+  color: #fff;
+  font-size: .8rem;
+  font-weight: 600;
+}
+.info { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: .875rem; border-top: 1px solid var(--line); }
+.info p { margin: 0; }
+.brand, .rating { color: #59627a; font-size: .8rem; }
+.title { margin: .25rem 0 .4rem; font-size: 1rem; font-weight: 500; line-height: 1.4; overflow-wrap: anywhere; }
+.info .prices { margin-top: auto; padding-top: .75rem; font-variant-numeric: tabular-nums; }
+.price { font-size: 1.15rem; font-weight: 600; }
+.old-price { color: #59627a; font-size: .85rem; }
+
+/* Phân trang */
+.pagination { --bs-pagination-color: var(--blue); --bs-pagination-hover-color: var(--blue); --bs-pagination-focus-color: var(--blue); --bs-pagination-active-bg: var(--blue); --bs-pagination-active-border-color: var(--blue); gap: .25rem; }
+.page-link { display: grid; place-items: center; min-width: 2.5rem; height: 2.5rem; padding: 0 .5rem; border-radius: 8px !important; }
